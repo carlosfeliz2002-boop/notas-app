@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis notas</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 600px; margin: 2rem auto; padding: 0 1rem; background: #f4f6f5; }
+    form { display: grid; gap: .5rem; margin-bottom: 1.5rem; }
+    input, textarea, button { font: inherit; padding: .6rem; border: 1px solid #bbb; border-radius: 6px; }
+    button { cursor: pointer; background: #1c6b74; color: white; border: none; }
+    .nota { background: #fff8c5; border-radius: 8px; padding: 1rem; margin-bottom: .75rem; }
+    .nota h3 { margin: 0 0 .25rem; }
+    .nota button { background: #b3412e; padding: .3rem .7rem; margin-right: .3rem; }
+    .nota button.editar { background: #56666a; }
+  </style>
+</head>
+<body>
+  <h1>📝 Mis notas</h1>
+
+  <form id="formulario">
+    <input id="titulo" placeholder="Título" required>
+    <textarea id="contenido" placeholder="Escribe tu nota..." rows="3"></textarea>
+    <button type="submit">Guardar nota</button>
+  </form>
+
+  <div id="lista"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
